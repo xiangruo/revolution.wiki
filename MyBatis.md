@@ -20,10 +20,4 @@
 	public void update(Account account);
 
 ## 配置文件
-> <insert id="insert" parameterType="Account" keyProperty="id" useGeneratedKeys="true">
-> 	<![CDATA[
-> 		insert INTO account (id,email) VALUES(null,#{email})
-> 	]]>
-> </insert>
-
-> </mapper>
+暂时不会弄效果。请参考项目中的account_sql.xml的文件
