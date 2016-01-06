@@ -40,11 +40,8 @@ spring的配置文件
         <property name="testOnBorrow" value="false"/>
         <property name="testOnReturn" value="false"/>
         <property name="removeAbandoned" value="true"/>
-        <!-- 打开removeAbandoned功能 -->
         <property name="removeAbandonedTimeout" value="1800"/>
-        <!-- 1800秒，也就是30分钟 -->
         <property name="logAbandoned" value="true"/>
-        <!-- 关闭abanded连接时输出错误日志 -->
     </bean>
 
     <!-- MyBatis配置 -->
