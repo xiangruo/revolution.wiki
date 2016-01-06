@@ -20,10 +20,10 @@
 	public void update(Account account);
 
 ## 配置文件
-<insert id="insert" parameterType="Account" keyProperty="id" useGeneratedKeys="true">
-	<![CDATA[
-		insert INTO account (id,email) VALUES(null,#{email})
-	]]>
-</insert>
+> <insert id="insert" parameterType="Account" keyProperty="id" useGeneratedKeys="true">
+> 	<![CDATA[
+> 		insert INTO account (id,email) VALUES(null,#{email})
+> 	]]>
+> </insert>
 
-</mapper>
+> </mapper>
