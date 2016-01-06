@@ -4,6 +4,14 @@ mybatis相关依赖包
 *  mysql-connector-java
 *  spring-jdbc
 
+
+**		<dependency>**
+			**<groupId>org.springframework</groupId>**
+			**<artifactId>spring-jdbc</artifactId>**
+		**</dependency>**
+
+
+
 spring的配置文件
 
     <!-- MyBatis配置 -->
