@@ -1,24 +1,24 @@
 mybatis相关依赖包
-		<dependency>
-			<groupId>org.mybatis</groupId>
-			<artifactId>mybatis-spring</artifactId>
-		</dependency>
-		<dependency>
-			<groupId>com.alibaba</groupId>
-			<artifactId>druid</artifactId>
-		</dependency>
-		<dependency>
-			<groupId>org.mybatis</groupId>
-			<artifactId>mybatis</artifactId>
-		</dependency>
-		<dependency>
-			<groupId>mysql</groupId>
-			<artifactId>mysql-connector-java</artifactId>
-		</dependency>
-		<dependency>
-			<groupId>org.springframework</groupId>
-			<artifactId>spring-jdbc</artifactId>
-		</dependency>
+		`<dependency>`
+			`<groupId>org.mybatis</groupId>`
+			`<artifactId>mybatis-spring</artifactId>`
+		`</dependency>`
+		`<dependency>`
+			`<groupId>com.alibaba</groupId>`
+			`<artifactId>druid</artifactId>`
+		`</dependency>`
+		`<dependency>`
+			`<groupId>org.mybatis</groupId>`
+			`<artifactId>mybatis</artifactId>`
+		`</dependency>`
+		`<dependency>`
+			`<groupId>mysql</groupId>`
+			`<artifactId>mysql-connector-java</artifactId>`
+		`</dependency>`
+		`<dependency>`
+			`<groupId>org.springframework</groupId>`
+			`<artifactId>spring-jdbc</artifactId>`
+		`</dependency>`
 spring的配置文件
 
     <!-- MyBatis配置 -->
