@@ -1,1 +1,1 @@
-Welcome to the revolution wiki!
+Java相关
