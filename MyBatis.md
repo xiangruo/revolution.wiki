@@ -5,10 +5,7 @@ mybatis相关依赖包
 *  spring-jdbc
 
 
-**		<dependency>**
-			**<groupId>org.springframework</groupId>**
-			**<artifactId>spring-jdbc</artifactId>**
-		**</dependency>**
+
 
 
 
