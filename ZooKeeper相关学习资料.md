@@ -5,7 +5,7 @@
 
 [Watcher例子的类图](https://raw.github.com/llohellohe/zookeeper/master/docs/class-java-example.png)
 
-####二.O'Reilly.ZooKeeper.Distributed process coordination.2013笔记
+####二.笔记
 [按章节笔记](https://github.com/llohellohe/llohellohe.github.com/tree/master/readers/ZooKeeper)
 
 ####三.深入
