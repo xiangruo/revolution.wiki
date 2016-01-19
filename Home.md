@@ -6,3 +6,5 @@
 Java HTTP 客户端
 ###  joda-time
 好用的时间插件
+###  curator
+一个好用的zookeeper的api的包
