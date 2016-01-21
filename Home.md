@@ -11,4 +11,5 @@ Java HTTP 客户端
 ###  quartz　　
 加入了quartz模块，但是不在这个项目里。quartz－demo
 ###elastic-job
-todo...一个当当开源的作业调度框架，打算下次写一个demo
+当当开源的一个作业调度系统
+http://dangdangdotcom.github.io/elastic-job/userGuide.html
