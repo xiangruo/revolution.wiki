@@ -6,7 +6,7 @@
 Java HTTP 客户端
 ###  joda-time
 好用的时间插件
-###  curator
-一个好用的zookeeper的api的包
-###  quartz
-加入了quartz模块，但是不在这个项目里。过段时间整合到这个项目中
+###  curator 
+一个好用的zookeeper的api的包。demo请看zookeeper
+###  quartz　　
+加入了quartz模块，但是不在这个项目里。quartz－demo
