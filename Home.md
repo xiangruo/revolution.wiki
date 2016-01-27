@@ -12,3 +12,5 @@ Java HTTP 客户端
 加入了quartz模块，但是不在这个项目里。quartz－demo
 ###elastic-job
 [当当开源的一个作业调度系统](http://dangdangdotcom.github.io/elastic-job/userGuide.html)
+###加入mock测试
+可以对视图层进行单元测试
