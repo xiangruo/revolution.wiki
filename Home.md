@@ -16,3 +16,4 @@ Java HTTP 客户端
 可以对视图层进行单元测试
 ###Thrift hello world
 [hello world地址](http://www.ibm.com/developerworks/cn/java/j-lo-apachethrift/)
+
