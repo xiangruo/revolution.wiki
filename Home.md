@@ -14,3 +14,5 @@ Java HTTP 客户端
 [当当开源的一个作业调度系统](http://dangdangdotcom.github.io/elastic-job/userGuide.html)
 ###加入mock测试
 可以对视图层进行单元测试
+###Thrift hello world
+[hello world地址](http://www.ibm.com/developerworks/cn/java/j-lo-apachethrift/)
