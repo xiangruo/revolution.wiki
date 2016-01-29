@@ -1,3 +1,3 @@
-1、定义profile。
-2、build标签中添加filter标签，实现用配置文件替换的功能。
-3、resource标签中定义filtering属性为true。
+1．新建src.main.portable．并创建dev.xml/test.xml/prod.xml
+2.在pom文件里面加入portable-config-maven-plugin插件
+３.编写脚本　mvn clean install -Ptest -Dmaven.test.skip=true
